@@ -1,0 +1,49 @@
+LONG VIDEO (post at 18:00 Sydney, 1 Dec 2026, if Metricool does not publish it)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-11-29-how-a-thermos-keeps-hot-and-cold.mp4
+Thumbnail (only once the channel is verified): https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-11-29-how-a-thermos-keeps-hot-and-cold.jpg
+
+Title:
+Your Flask Can't Tell Hot From Cold
+
+Description:
+A vacuum flask doesn't know whether your drink is hot or cold: it simply slows heat moving in either direction. This short animated explainer shows how the empty gap and the shiny walls block the three ways heat travels, and where heat still sneaks out.
+
+What is covered:
+- Heat always flows from hot to cold
+- Conduction, convection and radiation, with everyday examples
+- Inside a flask: two bottles with a near-vacuum between them
+- Why empty space stops conduction and convection
+- Quick question: which kind of heat can cross empty space?
+- Shiny surfaces that bounce infrared back, both ways
+- The weak spot: the stopper and the neck
+- From James Dewar's lab in 1892 to the Thermos company in 1904, and MRI scanners today
+
+The drawings are simplified and not to scale.
+
+Sources:
+https://www.explainthatstuff.com/vacuumflasks.html
+https://en.wikipedia.org/wiki/Vacuum_flask
+https://van.physics.illinois.edu/ask/listing/1851
+https://www.iflscience.com/how-does-a-thermos-know-to-keep-hot-things-hot-and-cold-things-cold-78117
+
+#Science #HowThingsWork #Explained
+
+Tags: how does a thermos work, vacuum flask explained, conduction convection radiation, how things work, science explained
+Category: Science & Technology. Audience: "No, it's not made for kids".
+First comment: What do you usually keep in a flask: something hot, or something cold?
+
+SHORT (post at 19:00 Sydney, 1 Dec 2026; upload it as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-11-29-how-a-thermos-keeps-hot-and-cold-short.mp4
+
+Title:
+How does a flask keep hot and cold? #Shorts
+
+Description:
+A vacuum flask doesn't choose: an empty gap and shiny walls block heat moving in either direction, so hot stays hot and cold stays cold for hours.
+
+Full video on the channel.
+
+#Science #HowThingsWork #Shorts
+
+First comment: Has a flask ever kept your drink hot longer than you expected?
+Audience: "No, it's not made for kids".
