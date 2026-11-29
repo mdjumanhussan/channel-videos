@@ -1,0 +1,50 @@
+LONG VIDEO (post at 18:00 Sydney, 2 Dec 2026, if Metricool does not publish it)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-11-30-what-your-phone-camera-sees.mp4
+Thumbnail (only once the channel is verified): https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-11-30-what-your-phone-camera-sees.jpg
+
+Title:
+What Your Phone Sees That You Can't
+
+Description:
+Point a TV remote at your phone camera and press a button: the screen shows a flash your eyes can't see. This short animated explainer shows what that light is, how a remote uses it to talk to your TV, and why a camera can pick it up.
+
+What is covered:
+- The trick: a remote's flash that only the camera shows
+- The visible band (about 380 to 700 nanometres) and infrared, just past red
+- How a remote sends a button press as a code of infrared flashes
+- The fast flicker (about 38,000 times a second) the TV listens for
+- Quick question: a special lens, or the ordinary camera sensor?
+- Why silicon camera sensors pick up near infrared
+- The filter that blocks most infrared, and why some still gets through
+- A free remote tester: flash or no flash
+
+The drawings are simplified and not to scale. How well the flash shows up varies from phone to phone.
+
+Sources:
+https://science.nasa.gov/ems/09_visiblelight
+https://en.wikipedia.org/wiki/Infrared_cut-off_filter
+https://www.edmundoptics.com/knowledge-center/video/tutorials/infrared-light/
+https://electronics.howstuffworks.com/remote-control2.htm
+https://learn.sparkfun.com/tutorials/ir-communication/ir-communication-basics
+
+#Technology #HowThingsWork #Explained
+
+Tags: why can my phone camera see infrared, tv remote phone camera trick, infrared light explained, how does a tv remote work, how things work
+Category: Science & Technology. Audience: "No, it's not made for kids".
+First comment: Did the flash show up better on your front camera or your back camera?
+
+SHORT (post at 19:00 Sydney, 2 Dec 2026; upload it as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-11-30-what-your-phone-camera-sees-short.mp4
+
+Title:
+Why can your phone see this flash? #Shorts
+
+Description:
+A TV remote talks in infrared light, just past red. Your eyes can't see it, but a phone's silicon camera sensor can, so the flash shows up on screen.
+
+Full video on the channel.
+
+#Technology #HowThingsWork #Shorts
+
+First comment: Did you just go and try this with your own remote?
+Audience: "No, it's not made for kids".
