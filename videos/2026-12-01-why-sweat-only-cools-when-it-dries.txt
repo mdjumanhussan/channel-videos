@@ -1,0 +1,49 @@
+LONG VIDEO (post at 18:00 Sydney, 3 Dec 2026, if Metricool does not publish it)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-01-why-sweat-only-cools-when-it-dries.mp4
+Thumbnail (only once the channel is verified): https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-01-why-sweat-only-cools-when-it-dries.jpg
+
+Title:
+Sweat Only Cools You When It Dries
+
+Description:
+Sweat sitting on your skin doesn't cool you: the cooling happens when it evaporates and carries your heat away as vapour. This short animated explainer shows how that works, why humid days feel so much hotter, and why a breeze helps.
+
+What is covered:
+- The puzzle: dripping with sweat on a humid day, and still hot
+- Your core at about 37 °C, and 2 to 4 million sweat glands
+- Why turning into vapour takes energy, and where that energy comes from
+- How much heat: about 580 kcal for each litre of sweat that evaporates
+- Quick question: dry desert or humid tropics, where does sweat cool you better?
+- Why humid air slows evaporation (31 °C at 85% humidity can feel like about 43 °C)
+- Why evaporation is the only way left to shed heat when the air is hotter than your skin
+- Moving air, and a 2026 study on how still, dry heat can stall evaporation
+
+The drawings are simplified and not to scale. "About seven litres of water brought to the boil" is our own arithmetic (580 kcal ÷ about 80 kcal per litre from room temperature). This video explains how the body cools itself; it is not medical advice.
+
+Sources:
+https://hyperphysics.gsu.edu/hbase/thermo/sweat.html
+https://www.livescience.com/59254-facts-about-sweating.html
+https://engineering.mit.edu/ask-an-engineer/why-do-we-sweat-more-in-high-humidity
+https://news.asu.edu/20260819-science-and-technology-science-sweating-still-holds-surprises
+
+#Science #HumanBody #Explained
+
+Tags: how does sweat cool you, why humid heat feels hotter, evaporative cooling, why do we sweat, science explained
+Category: Science & Technology. Audience: "No, it's not made for kids".
+First comment: Which feels worse to you: dry heat or sticky, humid heat?
+
+SHORT (post at 19:00 Sydney, 3 Dec 2026; upload it as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-01-why-sweat-only-cools-when-it-dries-short.mp4
+
+Title:
+Why doesn't sweat cool you when it's humid? #Shorts
+
+Description:
+Sweat only cools you when it evaporates; humid air is already nearly full of water vapour, so sweat evaporates slowly and drips off without taking your heat.
+
+Full video on the channel.
+
+#Science #HumanBody #Shorts
+
+First comment: Have you ever felt cooler the moment a breeze hit you?
+Audience: "No, it's not made for kids".
