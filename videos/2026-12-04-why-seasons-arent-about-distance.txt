@@ -1,0 +1,45 @@
+Backup text in case Metricool's free-plan limit stops these posts from publishing (scheduled in Metricool as 453280845 and 453280953).
+
+LONG VIDEO (post 6 Dec 2026, 18:00 Sydney)
+Video: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-04-why-seasons-arent-about-distance.mp4
+Title: Why Isn't Summer When Earth Is Closest to the Sun?
+Audience: No, it's not made for kids. Category: Science & Technology.
+Tags: why do we have seasons, earth closest to the sun in january, perihelion and aphelion, earth axial tilt, science explained
+First comment: Where are you watching from: is it summer or winter there right now?
+Description:
+Earth is closest to the Sun in early January, yet that's the middle of winter in the north. This short animated explainer shows why distance barely matters, and how Earth's tilt makes the seasons.
+
+What is covered:
+- The puzzle: closest to the Sun in January, but winter up north
+- About 147 million km in January vs about 152 million km in July: only about 3% apart
+- The clue: winter in London while it's summer in Sydney
+- Earth's axis, tilted about 23.5 degrees, always pointing the same way
+- Quick question: tilt a torch, and what happens to the spot of light?
+- A high Sun vs a low Sun: the same light spread over more ground
+- Longer days: about 15 hours of sunshine in June vs 9 or 10 in December (much of the US)
+- What distance does do: sunlight about 7% stronger in January, softened by the southern oceans
+
+The drawings are simplified and not to scale.
+
+Sources:
+https://spaceplace.nasa.gov/seasons/en/
+https://www.scientificamerican.com/article/earths-aphelion-isnt-the-reason-for-the-seasons/
+https://openstax.org/books/astronomy/pages/4-2-the-seasons
+https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/
+https://www.nationalgeographic.com/science/article/130705-sun-earth-perihelion-aphelion-science-seasons-heat-summer-winter
+https://spaceweather.com/glossary/perihelion.htm
+https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons
+
+#Science #Space #Explained
+
+SHORT (post 6 Dec 2026, 19:00 Sydney; upload as a Short)
+Video: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-04-why-seasons-arent-about-distance-short.mp4
+Title: Closest to the Sun, so why winter? #Shorts
+Audience: No, it's not made for kids.
+First comment: Did you think summer came from being closer to the Sun?
+Description:
+Seasons come from Earth's tilt, not its distance: in January the north leans away from the Sun, so it's winter there even though Earth is at its closest.
+
+Full video on the channel.
+
+#Science #Space #Shorts
