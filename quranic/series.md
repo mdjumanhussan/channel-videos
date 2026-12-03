@@ -35,7 +35,7 @@ Verse references are starting points. The daily job confirms every quoted verse 
 | 25 | Sulayman and the ant | 27:15–19 | 2026-11-25 | manual (Metricool limit): built on Juman's request, not scheduled; posted by Juman by hand 2026-11-25 13:16 (Facebook, first Kokoro-voice cut) |
 | 26 | Sulayman, the hoopoe and the Queen of Saba | 27:20–44 | 2026-12-02 | 2026-12-03 21:45, Facebook + Instagram + TikTok (Metricool post 450368118) |
 | 27 | Prophet Yunus in the belly of the whale | 37:139–148, 21:87–88 | 2026-11-30 | manual (Metricool limit): built on Juman's request (chat), taken ahead of row 26 at his choice; for Juman to post by hand; caption file videos/quranic/027-yunus-and-the-fish.txt; posted by Juman by hand 2026-11-29 13:34 (Facebook, per Metricool analytics) |
-| 28 | Zakariya's prayer and the gift of Yahya | 19:2–15, 3:38–41 | | |
+| 28 | Zakariya's prayer and the gift of Yahya | 19:2–15, 3:38–41 | 2026-12-03 | 2026-12-04 21:45, Facebook + Instagram + TikTok (Metricool post 451904437) |
 | 29 | Maryam: the purest woman | 3:35–37, 3:42–47 | | |
 | 30 | The birth of Isa | 19:16–34 | | |
 | 31 | The miracles of Isa | 3:49, 5:110–115 | | |
