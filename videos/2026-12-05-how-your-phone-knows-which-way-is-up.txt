@@ -1,0 +1,46 @@
+Backup text for 2026-12-05 (scheduled in Metricool; use only if a post fails)
+Post times (Australia/Sydney): long video 7 Dec 2026 18:00, Short 7 Dec 2026 19:00
+Audience: "No, it's not made for kids". Upload the Short as a Short.
+
+=== LONG VIDEO ===
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-05-how-your-phone-knows-which-way-is-up.mp4
+Title: How Your Phone Knows Which Way Is Up
+Category: Science & Technology
+
+Description:
+There's a tiny weight inside your phone, hanging on springs, and it's how your phone knows which way is up. This short animated explainer shows how that silicon sensor works, why it feels nothing when you drop your phone, and how it decides when to turn the screen.
+
+What is covered:
+- The hidden weight: a ball in a box, held by springs
+- Why gravity makes the weight sag toward the ground
+- The real thing: a comb-shaped piece of silicon about half a millimetre across
+- How the chip measures the shift: comb fingers, gaps and electric charge
+- Quick question: what does the sensor feel when you drop your phone?
+- Free fall: why the sensor reads zero
+- Three sensors at right angles, and the threshold before the screen turns
+- Step counting, and the gyroscope that helps with small, quick turns
+
+The drawings are simplified and not to scale. The threshold line is illustrative.
+
+Sources:
+https://www.ibtimes.com/how-does-accelerometer-work-smartphone-bill-hammack-engineer-guy-explains-full-text-699762
+https://www.sciencebuddies.org/science-fair-projects/references/accelerometer
+https://www.scienceabc.com/innovation/smartphones-change-orientation-horizontal-landscape-gravity-sensor-accelerometer.html
+https://arxiv.org/abs/2508.12249
+https://gizmodo.com/all-the-sensors-in-your-smartphone-and-how-they-work-1797121002
+
+#Technology #HowThingsWork #Explained
+
+Tags: how does my phone know which way is up, accelerometer explained, how screen rotation works, mems accelerometer, how things work
+First comment: Has your screen ever flipped sideways when you were lying in bed?
+
+=== SHORT ===
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-05-how-your-phone-knows-which-way-is-up-short.mp4
+Title: How does your phone know up from down? #Shorts
+Description:
+A tiny silicon weight on springs sags toward the ground, and your phone measures which way it sags, so it knows which way is down.
+
+Full video on the channel.
+
+#Technology #HowThingsWork #Shorts
+First comment: Did you think a gyroscope was doing all of this?
