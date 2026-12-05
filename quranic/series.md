@@ -57,7 +57,7 @@ Hadith numbers below are hints. Confirm each one on sunnah.com before writing (c
 
 | # | Story | Hint | Built | Scheduled (Sydney) |
 |---|---|---|---|---|
-| 43 | The man who killed 99 people and sought forgiveness | Bukhari 3470, Muslim 2766 | | |
+| 43 | The man who killed 99 people and sought forgiveness | Bukhari 3470, Muslim 2766 | 2026-12-05 (cinematic special, built on Juman's request ahead of the series order; Bukhari 3470 only, confirmed on sunnah.com) | manual: for Juman to post by hand; caption file videos/quranic/043-the-man-who-killed-99.txt |
 | 44 | Three men trapped in a cave | Bukhari 2272 | | |
 | 45 | The man who gave water to a thirsty dog | Bukhari 2363 | | |
 | 46 | The leper, the bald man and the blind man | Bukhari 3464 | | |
