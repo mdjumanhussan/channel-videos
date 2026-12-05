@@ -37,7 +37,7 @@ Verse references are starting points. The daily job confirms every quoted verse 
 | 27 | Prophet Yunus in the belly of the whale | 37:139–148, 21:87–88 | 2026-11-30 | manual (Metricool limit): built on Juman's request (chat), taken ahead of row 26 at his choice; for Juman to post by hand; caption file videos/quranic/027-yunus-and-the-fish.txt; posted by Juman by hand 2026-11-29 13:34 (Facebook, per Metricool analytics) |
 | 28 | Zakariya's prayer and the gift of Yahya | 19:2–15, 3:38–41 | 2026-12-03 | 2026-12-04 21:45, Facebook + Instagram + TikTok (Metricool post 451904437) |
 | 29 | Maryam: the purest woman | 3:35–37, 3:42–47 | 2026-12-04 | 2026-12-05 21:45, Facebook + Instagram + TikTok (Metricool post 453493420) |
-| 30 | The birth of Isa | 19:16–34 | | |
+| 30 | The birth of Isa | 19:16–34 | 2026-12-05 | 2026-12-06 21:45, Facebook + Instagram + TikTok (Metricool post 454971295) |
 | 31 | The miracles of Isa | 3:49, 5:110–115 | | |
 | 32 | The People of the Cave | 18:9–26 | | |
 | 33 | Dhul-Qarnayn and the great wall | 18:83–98 | | |
