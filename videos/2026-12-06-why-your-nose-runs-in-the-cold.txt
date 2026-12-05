@@ -1,0 +1,47 @@
+Backup text for 2026-12-06 (scheduled in Metricool; use only if a post fails)
+Post times (Australia/Sydney): long video 8 Dec 2026 18:00, Short 8 Dec 2026 19:00
+Audience: "No, it's not made for kids". Upload the Short as a Short.
+
+=== LONG VIDEO ===
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-06-why-your-nose-runs-in-the-cold.mp4
+Title: Why Your Nose Runs in the Cold (It's Not a Cold)
+Category: Education
+
+Description:
+Your nose runs on a cold day because it's working, not because you're sick. This short animated explainer shows the two jobs your nose is doing: adding water to dry, cold air, and catching the water from your own warm breath.
+
+What is covered:
+- The fog test: breathe on a cold window
+- How your nose warms and wets every breath (close to 100% humidity by the back of the nose)
+- Why cold air is dry: at most about 5 g of water per cubic metre at 0 °C, versus about 44 g at 37 °C
+- Job one: a nerve reflex that tells glands to make more thin, watery fluid
+- Quick question: the air you breathe in, or the air you breathe out?
+- Job two: warm breath turning back into water on your cold nose tip
+- "Skier's nose": about half of 144 skiers in a 2001 study
+- Why it isn't the same as catching a cold, and why a scarf helps
+
+The drawings are simplified and not to scale. "Nearly nine times" is our own arithmetic from the rounded figures (44 ÷ 5). This video explains how the body works; it is not medical advice.
+
+Sources:
+https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/
+https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses
+https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose
+https://pubmed.ncbi.nlm.nih.gov/11732814/
+https://openbooks.lib.msu.edu/collegephysics1/chapter/humidity-evaporation-and-boiling-2
+https://www.cdc.gov/common-cold/index.html
+
+#HumanBody #Science #Explained
+
+Tags: why does my nose run in the cold, runny nose in cold weather, skier's nose, cold-induced rhinitis, human body explained
+First comment: Does your nose start running the moment you step outside on a cold morning?
+
+=== SHORT ===
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-06-why-your-nose-runs-in-the-cold-short.mp4
+Title: Why does your nose run in the cold? #Shorts
+Description:
+Cold air is dry, so nerves tell your nose to make extra fluid to wet each breath, and your warm breath turns back into water on your cold nose tip: it's your nose working, not a cold.
+
+Full video on the channel.
+
+#HumanBody #Science #Shorts
+First comment: Did you think a runny nose in the cold meant you were getting sick?
