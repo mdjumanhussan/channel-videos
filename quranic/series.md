@@ -38,7 +38,7 @@ Verse references are starting points. The daily job confirms every quoted verse 
 | 28 | Zakariya's prayer and the gift of Yahya | 19:2–15, 3:38–41 | 2026-12-03 | 2026-12-04 21:45, Facebook + Instagram + TikTok (Metricool post 451904437) |
 | 29 | Maryam: the purest woman | 3:35–37, 3:42–47 | 2026-12-04 | 2026-12-05 21:45, Facebook + Instagram + TikTok (Metricool post 453493420) |
 | 30 | The birth of Isa | 19:16–34 | 2026-12-05 | 2026-12-06 21:45, Facebook + Instagram + TikTok (Metricool post 454971295) |
-| 31 | The miracles of Isa | 3:49, 5:110–115 | | |
+| 31 | The miracles of Isa | 3:49, 5:110–115 | 2026-12-06 | 2026-12-07 21:45, Facebook + Instagram + TikTok (Metricool post 455983786) |
 | 32 | The People of the Cave | 18:9–26 | | |
 | 33 | Dhul-Qarnayn and the great wall | 18:83–98 | | |
 | 34 | Luqman's advice to his son | 31:12–19 | | |
@@ -57,7 +57,7 @@ Hadith numbers below are hints. Confirm each one on sunnah.com before writing (c
 
 | # | Story | Hint | Built | Scheduled (Sydney) |
 |---|---|---|---|---|
-| 43 | The man who killed 99 people and sought forgiveness | Bukhari 3470, Muslim 2766 | 2026-12-05 (cinematic special, built on Juman's request ahead of the series order; Bukhari 3470 only, confirmed on sunnah.com) | manual: for Juman to post by hand; caption file videos/quranic/043-the-man-who-killed-99.txt |
+| 43 | The man who killed 99 people and sought forgiveness | Bukhari 3470, Muslim 2766 | 2026-12-05 (cinematic special, built on Juman's request ahead of the series order; Bukhari 3470 only, confirmed on sunnah.com) | manual: for Juman to post by hand; caption file videos/quranic/043-the-man-who-killed-99.txt; posted by Juman by hand 2026-12-05 10:28 (Facebook, per Metricool analytics) |
 | 44 | Three men trapped in a cave | Bukhari 2272 | | |
 | 45 | The man who gave water to a thirsty dog | Bukhari 2363 | | |
 | 46 | The leper, the bald man and the blind man | Bukhari 3464 | | |
