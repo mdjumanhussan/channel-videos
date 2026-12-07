@@ -1,0 +1,51 @@
+BACKUP TEXT (use only if Metricool fails to publish; it was scheduled for 10 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 10 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-08-how-tax-brackets-really-work.mp4
+Audience: "No, it's not made for kids". Category: Education.
+
+Title:
+A Higher Tax Bracket Won't Shrink Your Pay
+
+Description:
+Moving into a higher tax bracket can't shrink your pay: only the part of your income above the line is taxed at the higher rate. This short animated explainer shows how tax brackets really work, with three buckets and a $1,000 raise.
+
+What is covered:
+- The common fear: a raise into a higher bracket means less take-home pay
+- Tax brackets as buckets that fill in order (illustrative rates: 0%, 20%, 40%)
+- A $1,000 raise on $50,000: why you keep $600, not nothing
+- Top rate vs average rate (40% vs about 12.5% in the example)
+- A real example: Australia's 2026–27 resident rates on $60,000 (about 14% overall, before the Medicare levy)
+- A 2024 UK poll: nearly half of 3,312 people got this wrong
+- The catch: some surcharges and benefits switch on or off at a set income
+
+The bucket rates are made up to keep the sums easy and are labelled 'Illustrative'. Tax rules differ by country and change over time. This video explains how tax brackets work; it is not tax or financial advice.
+
+Sources:
+https://www.ato.gov.au/tax-rates-and-codes/tax-rates-australian-residents
+https://moneysmart.gov.au/income-tax
+https://taxpolicy.org.uk/2024/07/05/half-the-british-public-doesnt-understand-income-tax-new-data/
+https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge/medicare-levy-surcharge-income-thresholds-and-rates
+
+#Money #Tax #Explained
+
+Tags: how tax brackets work, marginal tax rate explained, will a pay rise put me in a higher tax bracket, average vs marginal tax rate, money explained
+
+First comment:
+Before watching, did you think a raise into a higher bracket could leave you with less?
+
+SHORT — post at 19:00 Sydney time, 10 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-08-how-tax-brackets-really-work-short.mp4
+
+Title:
+Can a higher tax bracket shrink your pay? #Shorts
+
+Description:
+No: a higher bracket only taxes the part of your pay above the line, so in this example a $1,000 raise leaves you $600 better off.
+
+Full video on the channel.
+
+#Money #Tax #Shorts
+
+First comment:
+Did you think your whole pay gets taxed at the higher rate?
