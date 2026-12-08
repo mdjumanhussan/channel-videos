@@ -1,0 +1,55 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 11 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 11 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-09-why-bread-goes-stale.mp4
+Audience: "No, it's not made for kids". Category: Education.
+
+Title:
+Why Bread Goes Stale Faster in the Fridge
+
+Description:
+Stale bread isn't dried-out bread: in 1852, bread sealed so no water could escape still went stale. This short animated explainer shows what really happens inside the crumb, why the fridge speeds it up, and why warming bread softens it again.
+
+What is covered:
+- The 1852 sealed-bread test (Jean-Baptiste Boussingault)
+- Why stale bread feels dry even though the water is still in it
+- Inside a slice: starch grains swell in the oven and loosen into a soft tangle
+- Staling: starch molecules slowly line up into tiny crystals and lock water away (retrogradation)
+- Quick question: counter, fridge or freezer?
+- Why the fridge (about 4 °C) makes bread stale fastest, even though it slows mould
+- Why the freezer almost stops it
+- Heating past about 60 °C melts the crystals, so toast and warmed bread go soft again
+
+The drawings are simplified. The bars comparing counter, fridge and freezer are illustrative; the 2011 study ranked 4 °C fastest against 25 °C and −18 °C.
+
+Sources:
+https://app.ckbk.com/reference/food00011c10s001e005se006se001/staling
+https://app.ckbk.com/reference/food00011c10s001e005se006se002/reheating-reverses-staling
+https://www.sciencefocus.com/science/why-does-bread-go-stale/
+https://iufost.org/iufostold/wp-content/uploads/2017/04/66-The-Complexities-of-Bread-Staling.pdf
+https://agris.fao.org/search/en/records/65df4ed90f3e94b9e5d73a52
+https://www.scientificamerican.com/article/experts-why-does-food-get-stale/
+https://en.wikipedia.org/wiki/Staling
+
+#Science #Food #Explained
+
+Tags: why does bread go stale, bread stale in the fridge, starch retrogradation, how to keep bread fresh, kitchen science
+
+First comment:
+Where do you keep your bread: on the counter, in the fridge or in the freezer?
+
+SHORT — post at 19:00 Sydney time, 11 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-09-why-bread-goes-stale-short.mp4
+
+Title:
+Why does bread go stale? #Shorts
+
+Description:
+Bread goes stale because its starch slowly lines up into crystals that lock water away, not because it dries out, and the fridge speeds that up.
+
+Full video on the channel.
+
+#Science #Food #Shorts
+
+First comment:
+Did you think stale bread was just dried out?
