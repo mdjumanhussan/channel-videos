@@ -40,7 +40,7 @@ Verse references are starting points. The daily job confirms every quoted verse 
 | 30 | The birth of Isa | 19:16–34 | 2026-12-05 | 2026-12-06 21:45, Facebook + Instagram + TikTok (Metricool post 454971295) |
 | 31 | The miracles of Isa | 3:49, 5:110–115 | 2026-12-06 | 2026-12-07 21:45, Facebook + Instagram + TikTok (Metricool post 455983786) |
 | 32 | The People of the Cave | 18:9–26 | 2026-12-07 | 2026-12-08 21:45, Facebook + Instagram + TikTok (Metricool post 457092138) |
-| 33 | Dhul-Qarnayn and the great wall | 18:83–98 | | |
+| 33 | Dhul-Qarnayn and the great wall | 18:83–98 | 2026-12-08 | 2026-12-09 21:45, Facebook + Instagram + TikTok (Metricool post 458728587) |
 | 34 | Luqman's advice to his son | 31:12–19 | | |
 | 35 | The owners of the garden | 68:17–33 | | |
 | 36 | The man of the two gardens | 18:32–44 | | |
