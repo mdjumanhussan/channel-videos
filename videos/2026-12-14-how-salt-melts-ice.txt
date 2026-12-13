@@ -1,0 +1,53 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 16 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 16 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-14-how-salt-melts-ice.mp4
+Audience: "No, it's not made for kids". Category: Education.
+
+Title:
+Salt Melts Ice and Makes It Colder. Here's How
+
+Description:
+Salt isn't warm, yet it melts ice, and the salty ice ends up colder than before. This short animated explainer shows what salt really does at the surface of ice, where the heat for melting comes from, and why salt stops working on very cold days.
+
+What is covered:
+- Why salt is not a heater: it brings no heat at all
+- The edge of ice: water molecules keep breaking off and joining
+- Why salt only works once it dissolves in a thin film of water
+- The trick: salt makes it harder for water to rejoin the ice, so more leaves than joins
+- Quick question: if salt brings no heat, where does the heat for melting come from?
+- Why the salty mix cools below zero, and why roads keep melting anyway
+- Try it at home: ice cream in a bag
+- The limit: road salt struggles below about minus ten, and even the saltiest water freezes at about minus 21 °C; sand only adds grip
+
+The drawings are simplified. Sources give the road-salt limit as about −9 °C (15 °F) or −12 °C, so the video says "about minus ten".
+
+Sources:
+https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/
+https://www.sciencebuddies.org/stem-activities/ice-cream-bag
+https://www.greatersudbury.ca/live/transportation-parking-and-roads/road-maintenance/salting-and-sanding/commercial-and-home-salt-use/how-does-salt-work/
+https://www2.ph.ed.ac.uk/~gja/thermo/course_notes/topicICECREAM.pdf
+https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice
+
+#Science #Chemistry #Explained
+
+Tags: how does salt melt ice, why salt melts ice, freezing point depression, why salt makes ice colder, ice cream in a bag, kitchen science
+
+First comment:
+Before this, did you think salt warmed the ice up?
+
+SHORT — post at 19:00 Sydney time, 16 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-14-how-salt-melts-ice-short.mp4
+
+Title:
+Salt melts ice. Not the way you think #Shorts
+
+Description:
+Salt brings no heat: it makes it harder for water to rejoin the ice, so the ice melts, and melting pulls heat from the ice itself, so it gets colder.
+
+Full video on the channel.
+
+#Science #Chemistry #Shorts
+
+First comment:
+Have you ever made ice cream in a bag?
