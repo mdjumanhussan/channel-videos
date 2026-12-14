@@ -1,0 +1,51 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 17 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 17 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-15-how-phones-see-in-the-dark.mp4
+Audience: "No, it's not made for kids". Category: Science & Technology.
+
+Title:
+How Can a Tiny Phone Camera See in the Dark?
+
+Description:
+Your phone's night photo isn't one photo: it is many short photos, lined up and averaged. This short animated explainer shows why dim light makes grainy photos, why one long exposure would blur, and how stacking frames cleans up the picture.
+
+What is covered:
+- How a camera catches light: each pixel is like a bucket in the rain
+- Why dim light lands at random and makes grain (noise)
+- Why a long exposure blurs in your hand, and how far stabilisation helps
+- Night mode: up to 15 short frames in about 5 seconds (Google Pixel)
+- Lining the frames up, and leaving out what moves or blurs
+- Averaging: the scene stays, the random noise cancels
+- Quick question: how many frames make the noise ten times weaker?
+- How to help your phone, and why it can't see in total darkness
+
+The drawings are simplified. Frame counts and times are from Google's 2018 description of Night Sight on Pixel phones; the iPhone times are from a MacRumors guide. The bathroom-scale readings are illustrative.
+
+Sources:
+https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/
+https://www.macrumors.com/guide/night-mode
+https://people.csail.mit.edu/fredo/comp-photo-book/10-multiple-exposure-imaging-01-denoising-by-averaging.html
+
+#Technology #Photography #Explained
+
+Tags: how does night mode work, phone camera night mode explained, why night photos are grainy, how phones take photos in the dark, image stacking, computational photography, how things work
+
+First comment:
+Do you hold your breath when you take a night photo?
+
+SHORT — post at 19:00 Sydney time, 17 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-15-how-phones-see-in-the-dark-short.mp4
+
+Title:
+How does your phone see in the dark? #Shorts
+
+Description:
+Your phone takes many short photos, lines them up and averages them: the scene stays and the random grain cancels, so 100 frames make it 10 times weaker.
+
+Full video on the channel.
+
+#Technology #Photography #Shorts
+
+First comment:
+Does your phone's night mode turn on by itself?
