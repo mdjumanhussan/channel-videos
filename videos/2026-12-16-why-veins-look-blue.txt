@@ -1,0 +1,51 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 18 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 18 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-16-why-veins-look-blue.mp4
+Audience: "No, it's not made for kids". Category: Education.
+
+Title:
+Your Veins Look Blue. Your Blood Never Is.
+
+Description:
+Your blood is always red, so why do the veins on your wrist look blue? This short animated explainer shows how red and blue light travel through skin, what a vein does to the red light, and why your brain reads the result as blue.
+
+What is covered:
+- Blood is always red: bright red with oxygen, dark red without
+- Light is a mix of colours, and each colour goes a different depth into skin
+- Red light goes deep (up to 5 to 10 mm); blue light bounces back near the surface
+- A vein soaks up red light, so less red comes back from above it
+- Quick question: is the light from a vein really blue?
+- Why your brain sees blue by comparing the vein with the skin around it
+- Why tiny surface vessels look pinkish red and deeper veins look bluest
+
+The drawings are simplified and not to scale. The bar heights in "The answer" are illustrative.
+
+Sources:
+https://theconversation.com/ive-always-wondered-why-do-our-veins-look-blue-when-our-blood-is-red-83143
+https://www.mentalfloss.com/science/body/if-blood-red-why-do-veins-look-blue
+https://opg.optica.org/abstract.cfm?URI=ao-35-7-1151
+https://www.psy.ritsumei.ac.jp/akitaoka/veinillusion-explanation.html
+
+#Science #HumanBody #Explained
+
+Tags: why do veins look blue, is blood blue, why are veins blue if blood is red, blood colour, how light travels through skin, human body facts, colour illusion
+
+First comment:
+Before this, did you think the blood in your veins was blue?
+
+SHORT — post at 19:00 Sydney time, 18 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-16-why-veins-look-blue-short.mp4
+
+Title:
+If blood is red, why are veins blue? #Shorts
+
+Description:
+Your blood is always red: red light goes deep into skin and a vein soaks it up, so less red comes back, and your brain reads that as blue next to your skin.
+
+Full video on the channel.
+
+#Science #HumanBody #Shorts
+
+First comment:
+Which colour did you think the blood in your veins was?
