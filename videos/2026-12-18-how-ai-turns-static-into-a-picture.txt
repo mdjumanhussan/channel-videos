@@ -1,0 +1,51 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 20 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 20 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-18-how-ai-turns-static-into-a-picture.mp4
+Audience: "No, it's not made for kids". Category: Science & Technology.
+
+Title:
+How AI Turns Static Into a Picture
+
+Description:
+Many AI image makers don't search for a photo: they start from pure static and clean it into a new picture, one small step at a time. This short animated explainer shows how diffusion models are trained, how they build a picture, and how your words steer every step.
+
+What is covered:
+- Why the AI doesn't search for a matching photo and paste it in
+- Training: adding noise to real photos until they are pure static
+- The one job the AI learns: guess which part is the noise
+- Making a picture: about 50 small cleanup steps in Stable Diffusion
+- How your prompt steers each step (CLIP, trained on about 400 million pictures paired with text)
+- Quick question: same words twice, same picture?
+- Why fewer steps look worse, and why it works on a small 64 x 64 version first
+
+The pictures in the video are simple drawings that illustrate the process, not real AI output.
+
+Sources:
+https://www.ibm.com/think/topics/diffusion-models
+https://huggingface.co/blog/stable_diffusion
+https://arxiv.org/abs/2006.11239
+https://proceedings.mlr.press/v139/radford21a.html
+
+#AI #Technology #Explained
+
+Tags: how ai image generators work, how does stable diffusion work, diffusion model explained, ai art explained, text to image ai, how ai makes pictures, what is a seed in ai art
+
+First comment:
+Did you think AI image makers searched for a photo, or drew from scratch?
+
+SHORT — post at 19:00 Sydney time, 20 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-18-how-ai-turns-static-into-a-picture-short.mp4
+
+Title:
+How does static become an apple? #Shorts
+
+Description:
+It learns to spot noise, then starts from pure static and removes a little noise about fifty times, with your words steering every step.
+
+Full video on the channel.
+
+#AI #Technology #Shorts
+
+First comment:
+What's the first thing you'd ask an AI to draw?
