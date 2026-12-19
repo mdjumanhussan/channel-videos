@@ -291,7 +291,7 @@ The owners of a garden swore to cut its fruit in the early morning, without maki
 
 At dawn they set out, lowering their voices: "There will surely not enter it today upon you [any] poor person." (68:24)
 
-When they saw it: "Indeed, we are lost. Rather, we have been deprived." (68:26–27) They blamed each other, then turned to their Lord: "Exalted is our Lord! Indeed, we were wrongdoers." (68:29) "Perhaps our Lord will substitute for us [one] better than it. Indeed, we are toward our Lord desirous." (Quran 68:32)
+When they saw it: "Indeed, we are lost. Rather, we have been deprived." (68:26–27) Then: "Exalted is our Lord! Indeed, we were wrongdoers." (68:29) They blamed each other (68:30), then hoped: "Perhaps our Lord will substitute for us [one] better than it. Indeed, we are toward our Lord desirous." (Quran 68:32)
 
 Never shut the poor out of what Allah gave you.
 
