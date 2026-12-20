@@ -1,0 +1,51 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 23 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 23 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-21-how-a-red-light-knows-youre-waiting.mp4
+Audience: "No, it's not made for kids". Category: Education.
+
+Title:
+How Does a Red Light Know You're Waiting?
+
+Description:
+Most traffic lights don't see you or weigh your car: they feel the metal in it, through a loop of wire cut into the road. This short animated explainer shows how that loop works, where to stop so the lights notice you, and how cities use the same loops to time their green lights.
+
+What is covered:
+- The thin lines cut into the road behind the stop line
+- The loop of wire, the roadside box and the magnetic field
+- How your car's metal changes the field, and how sensitive the detector is
+- Why rolling off the loop can cancel your turn
+- Bikes, diamond markings and the pedestrian button
+- SCATS, the traffic system first developed in New South Wales
+
+The drawings are diagrams. Grid numbers in the SCATS scene are illustrative.
+
+Sources:
+https://www.nsw.gov.au/driving-boating-and-transport/roads-safety-and-rules/bicycle-safety-and-rules/bicycle-detection
+https://www.transport.tas.gov.au/managing_the_roads/traffic_lights/accordions/how_do_traffic_signals_work
+https://www.fhwa.dot.gov/publications/research/operations/its/06108/02.cfm
+https://transport.vic.gov.au/business/road-and-traffic-management/traffic-lights/signal-coordination-and-automation/scats
+https://www.scats.nsw.gov.au
+
+#HowThingsWork #Engineering #Explained
+
+Tags: how do traffic lights know you are waiting, traffic light sensor, induction loop, inductive loop detector, lines in the road at traffic lights, bike not detected at traffic lights, SCATS
+
+First comment:
+Next time you stop at a red light, look down. Have you ever noticed those lines before?
+
+SHORT — post at 19:00 Sydney time, 23 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-21-how-a-red-light-knows-youre-waiting-short.mp4
+
+Title:
+How does a red light know you're there? #Shorts
+
+Description:
+A loop of wire cut into the road feels the metal in your car and tells the lights you're waiting, so stop right over the lines.
+
+Full video on the channel.
+
+#HowThingsWork #Engineering #Shorts
+
+First comment:
+Have you ever sat at a red light that never seemed to notice you?
