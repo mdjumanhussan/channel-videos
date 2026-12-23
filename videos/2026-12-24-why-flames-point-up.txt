@@ -1,0 +1,55 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 26 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 26 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-24-why-flames-point-up.mp4
+Audience: "No, it's not made for kids". Category: Science & Technology.
+
+Title:
+In Space, a Candle Flame Turns Into a Blue Ball
+
+Description:
+Tip a candle and its flame still points up, but in space the same flame becomes a small blue ball. This short animated explainer shows what a flame really is, why the cool air around it pushes it up, and what happens when gravity's pull is taken away.
+
+What is covered:
+- What actually burns in a candle (not the wick, not the solid wax)
+- Why hot gas is pushed up: "heat doesn't rise, hot air does"
+- The flow that feeds a flame fresh air and makes its teardrop shape
+- Why the tip glows yellow and the base is often blue
+- A quick question: which way does a spinning candle's flame point?
+- The falling-jar classroom demo
+- What NASA saw in microgravity: a round, soot-free, blue flame
+
+Please don't experiment with fire without an adult and a safe setup.
+
+Sources:
+https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/
+https://svs.gsfc.nasa.gov/31394
+https://wtamu.edu/~cbaird/sq/2014/07/10/what-makes-heat-rise/
+https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo35/demo35.html
+https://www.scientificamerican.com/article/how-does-a-flame-behave-i/
+https://van.physics.illinois.edu/qa/listing.php?id=1541
+https://www.hko.gov.hk/en/education/earth-science/optical-phenomena/00354-why-is-candlelight-yellow-and-gasgrill-light-blue.html
+https://en.wikipedia.org/wiki/Flame
+
+#Science #Physics #Explained
+
+Tags: why does a flame point up, candle flame in space, fire in zero gravity, why is a flame teardrop shaped, why is a candle flame yellow, blue flame, convection explained, does heat rise
+
+First comment:
+Before watching, what did you think a flame would look like in space?
+
+SHORT — post at 19:00 Sydney time, 26 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-24-why-flames-point-up-short.mp4
+
+Title:
+Why does a flame always point up? #Shorts
+
+Description:
+A flame is hot gas much lighter than the air around it: gravity pulls the cool air down and under, which pushes the flame up. In space, nothing pushes, so it becomes a round blue ball.
+
+Full video on the channel.
+
+#Science #Physics #Shorts
+
+First comment:
+Have you ever tipped a candle and watched the flame swing back up?
