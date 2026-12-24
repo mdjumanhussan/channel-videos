@@ -1,0 +1,50 @@
+HAND-UPLOAD TEXT (December's Metricool free-plan limit is used up, so the scheduled post will likely fail; it was scheduled for 27 Dec 2026)
+
+LONG VIDEO — post at 18:00 Sydney time, 27 Dec 2026
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-25-why-voice-typing-mishears-you.mp4
+Thumbnail (only if the channel is verified): https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-25-why-voice-typing-mishears-you.jpg
+Audience: "No, it's not made for kids". Category: Science & Technology.
+
+Title:
+Why Voice Typing Mishears You, and How It Works
+
+Description:
+Say "how to recognise speech" fast and it sounds almost like "how to wreck a nice beach", so how does your phone pick the right words? This short animated explainer follows your voice from air pressure to a picture of sound to words, and shows why noise, rare names and too little training audio make it slip.
+
+What is covered:
+- What your phone's microphone actually records (Whisper uses 16,000 measurements a second)
+- Why there are no gaps between spoken words
+- The spectrogram: a picture of sound, 100 slices a second
+- How a neural network trained on 680,000 hours of speech matches patterns to pieces of words
+- How context picks between words that sound alike
+- Why it mishears: noise, rare words, less training audio
+- A quick question: who makes more mistakes, a professional transcriber or a computer?
+- Three easy ways to help voice typing get it right
+
+Sources:
+https://en.wikipedia.org/wiki/Speech_segmentation
+https://arxiv.org/abs/2212.04356
+https://www.microsoft.com/en-us/research/blog/microsoft-researchers-achieve-new-conversational-speech-recognition-milestone/
+
+#Technology #AI #Explained
+
+Tags: how does voice typing work, why does voice typing get words wrong, speech recognition explained, speech to text, voice to text on your phone, spectrogram, wreck a nice beach, whisper ai
+
+First comment:
+What's the funniest thing voice typing has ever written for you?
+
+SHORT — post at 19:00 Sydney time, 27 Dec 2026 (upload as a Short)
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-25-why-voice-typing-mishears-you-short.mp4
+
+Title:
+How does your phone know what you said? #Shorts
+
+Description:
+It turns your voice into a picture of sound, a trained network matches the patterns to pieces of words, and context picks the words that fit; noise and rare names are what trip it up.
+
+Full video on the channel.
+
+#Technology #AI #Shorts
+
+First comment:
+Do you use voice typing, or do you always type by hand?
