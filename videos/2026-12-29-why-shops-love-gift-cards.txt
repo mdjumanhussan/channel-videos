@@ -1,0 +1,51 @@
+HAND-UPLOAD TEXT: 2026-12-29 episode
+Post times (Sydney): long video Thu 31 Dec 2026 18:00, Short 19:00.
+Audience: "No, it's not made for kids". Upload the Short as a Short (vertical file).
+
+=== LONG VIDEO ===
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-29-why-shops-love-gift-cards.mp4
+Thumbnail (only if the channel is verified for custom thumbnails): https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-29-why-shops-love-gift-cards.jpg
+
+Title:
+Why Shops Love Selling You Gift Cards
+
+Description:
+About four in ten American adults have a gift card they haven't used, and the shops that sold them don't mind. This short animated explainer shows what really happens to your money when a gift card is sold, and why some of it is never spent.
+
+What is covered:
+- Why the shop gets the cash on day one but hands over nothing yet
+- Why accountants treat a gift card like an IOU
+- "Breakage": the cards that are never spent, and why they're almost pure profit
+- How often people lose money on gift cards (a 2024 survey)
+- Why gift card money feels different, and pulls you toward treats
+- Simple ways to get full value from yours
+
+Sources:
+https://www.bankrate.com/credit-cards/news/gift-cards-survey/
+https://schneiderdowns.com/our-thoughts-on/gift-cards-cash-today-revenue-later/
+https://en.wikipedia.org/wiki/Breakage_(accounting)
+https://www.sciencedaily.com/releases/2014/12/141222111553.htm
+https://bfi.uchicago.edu/working-papers/on-the-mental-accounting-of-restricted-use-funds-how-gift-cards-change-what-people-purchase/
+https://www.accc.gov.au/consumers/advertising-and-promotions/gift-cards-and-discount-vouchers
+
+#Money #GiftCards #Economics
+
+Tags: gift cards, why shops love gift cards, gift card breakage, unused gift cards, how gift cards make money, gift card expiry, money psychology, everyday economics
+
+Category: Education
+
+First comment (post it yourself after the video goes live):
+Do you have a gift card sitting in a drawer right now?
+
+=== SHORT ===
+File: https://raw.githubusercontent.com/mdjumanhussan/channel-videos/main/videos/2026-12-29-why-shops-love-gift-cards-short.mp4
+
+Title:
+Why do shops love gift cards? #Shorts
+
+Description:
+Shops get your money the day a card is sold, hand over nothing until you spend it, and some cards are never spent at all. Full video on the channel.
+#Money #GiftCards #Shorts
+
+First comment:
+What's the oldest gift card you still haven't used?
